@@ -10,4 +10,4 @@ To check now, choose **Rindi-Agent › Check for Updates…**, or use the button
 
 An update keeps your settings, chats, models and macOS permissions. If a reply is still running when you choose **Install and Relaunch**, Rindi-Agent asks before stopping it.
 
-**Coming from 0.9.0?** That version can't update itself. Download 0.9.1 once from the [releases page](https://github.com/True2456/Rindi-Agent-releases/releases) and replace the app in Applications.
+**Coming from 0.9.0?** That version can't update itself. Download the latest version once from the [releases page](https://github.com/True2456/Rindi-Agent-releases/releases) and replace the app in Applications.

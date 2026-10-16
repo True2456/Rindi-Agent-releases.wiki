@@ -1,6 +1,6 @@
 ## Install the app
 
-1. Download `Rindi-Agent-0.9.1.dmg` from the [releases page](https://github.com/True2456/Rindi-Agent-releases/releases).
+1. Download `Rindi-Agent-0.9.2.dmg` from the [releases page](https://github.com/True2456/Rindi-Agent-releases/releases).
 2. Open the disk image and drag **Rindi-Agent** onto the **Applications** shortcut.
 3. Eject the disk image and open Rindi-Agent from Applications.
 
