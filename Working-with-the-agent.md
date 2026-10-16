@@ -12,8 +12,8 @@ From left to right along the bottom of the composer:
 | **Approve** | The agent mode: **Plan**, **Approve** or **Turbo** (see [section 4](Permission-modes-and-approvals)) |
 | **Thinking · Medium** | How long the model thinks before answering: Low, Medium or XHigh. Shift-Tab cycles it. |
 | Bar and `0/262.1k` | How much of the model's context the conversation uses |
-| Speaker | Read replies aloud |
-| Microphone | Dictate with on-device speech recognition |
+| Speaker | Read replies aloud (see [section 7](Voice)) |
+| Microphone | Dictate a prompt (see [section 7](Voice)) |
 | **Flash Next** | The model for the next message |
 | **Load** / **Unload** | Load the model ahead of time, or free its memory |
 | Arrow | Send (Return). Shift-Return adds a new line. **Stop** (⌘.) replaces it while the agent works. |

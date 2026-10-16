@@ -7,7 +7,7 @@ Open **Settings** with ⌘, or the button at the bottom of the sidebar. Use the 
 | **Performance** | Automatic compaction of long chats, how many recent conversations stay in memory, the SSD conversation cache, and the GPU buffer pool |
 | **Instructions** | Your global instructions file and installed skills |
 | **Tools & Permissions** | Plan guidance, the workspace sandbox, the approval policy, Native app control, each tool on or off, and execution limits |
-| **Voice** | Reading replies aloud: voice, rate and volume |
+| **Voice** | [Reading replies aloud](Voice): voice, rate and volume |
 | **MCP Servers** | Model Context Protocol servers |
 | **Logs** | The runtime log, with **Copy**, **Show Log File** and **Clear** |
 | **About** | Version, memory, [updates](Updating), data folder, runtime log, and **Reset…** |

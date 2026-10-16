@@ -8,6 +8,7 @@
 - [Permission modes and approvals](Permission-modes-and-approvals)
 - [The side panels](The-side-panels)
 - [Computer Use](Computer-Use)
+- [Voice](Voice)
 - [Settings](Settings)
 - [Instructions, skills and MCP servers](Instructions-skills-and-MCP-servers)
 - [Keyboard shortcuts and slash commands](Keyboard-shortcuts-and-slash-commands)

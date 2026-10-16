@@ -1,4 +1,4 @@
-The buttons at the top right of the window open panels beside the chat. The ⌥⌘ shortcuts are listed in [section 9](Keyboard-shortcuts-and-slash-commands).
+The buttons at the top right of the window open panels beside the chat. The ⌥⌘ shortcuts are listed in [section 10](Keyboard-shortcuts-and-slash-commands).
 
 ## Source Control
 

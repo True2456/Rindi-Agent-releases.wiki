@@ -17,4 +17,4 @@ For an edit, the proposed change appears just above the card:
 - **Allow Once** runs that one action. The next one asks again.
 - **Reject** refuses it. The agent is told and can try another approach.
 
-Commands run in a sandbox that, by default, can write only inside the workspace. **Settings › Tools & Permissions** sets the sandbox, the approval policy and the tools the model can use independently of the mode (see [section 7](Settings)).
+Commands run in a sandbox that, by default, can write only inside the workspace. **Settings › Tools & Permissions** sets the sandbox, the approval policy and the tools the model can use independently of the mode (see [section 8](Settings)).
